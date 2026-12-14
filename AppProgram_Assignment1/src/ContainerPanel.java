@@ -3,11 +3,6 @@ import java.awt.Graphics;
 import java.awt.Graphics2D;
 import java.awt.Dimension;
 
-
-// ContainerPanel class for CE203 Assignment to use and modify if needed
-// Date: 28/10/2026
-// Author: F. Doctor
-
 public class ContainerPanel extends JPanel{
 
     ContainerFrame conFrame;
