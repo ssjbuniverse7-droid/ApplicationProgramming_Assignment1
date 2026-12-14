@@ -3,11 +3,6 @@ import javax.swing.JPanel;
 import javax.swing.JFrame;
 import java.awt.BorderLayout;
 
-
-// ContainerFrame class for CE203 Assignment to use and modify if needed
-// Date: 28/10/2026
-// Author: F. Doctor
-
 // A skeleton JFrame class has been provided which you would need to modifiy to include the other GUI components
 // data structre and functionality specified in the assignment specification
 public class ContainerFrame extends JFrame{
